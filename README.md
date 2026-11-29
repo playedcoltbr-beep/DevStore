@@ -80,11 +80,25 @@ O DevStore é um sistema de gestão de estoque e vendas desenvolvido em Java par
 
 Os dados cadastrados são armazenados em arquivo e recuperados automaticamente na inicialização do sistema.
 
+
 ## 9. Evidências de Funcionamento
 
 As capturas de tela abaixo demonstram as funcionalidades implementadas e os testes realizados no sistema.
 
-[Adicionar capturas de tela do sistema funcionando]
+### Menu Principal
+![Menu Principal](screenshots/menu_principal.png)
+
+### Listagem de Produtos
+![Listagem de Produtos](screenshots/listagem_produtos.png)
+
+### Ordenação por Preço
+![Ordenação por Preço](screenshots/ordenacao_preco.png)
+
+### Mapa do Galpão
+![Mapa do Galpão](screenshots/mapa_galpao.png)
+
+### Persistência do Galpão
+![Persistência do Galpão](screenshots/persistencia_galpao.png)
 
 ## 10. Considerações Finais
 
