@@ -24,7 +24,7 @@ public class GerenciadorArquivo {
         try (BufferedWriter escritor =
                 new BufferedWriter(new FileWriter(caminhoArquivo))) {
 
-            // Salvar os produtos
+            // Salvar produtos
             for (Produto p : estoque.getProdutos()) {
 
                 String linha;
@@ -54,7 +54,6 @@ public class GerenciadorArquivo {
                             + ";" + e.getImposto();
 
                 } else {
-
                     continue;
                 }
 
@@ -62,7 +61,7 @@ public class GerenciadorArquivo {
                 escritor.newLine();
             }
 
-            // Salvar as posições no galpão
+            // Salvar posições ocupadas no galpão
             Produto[][] mapa = galpao.getGalpao();
 
             for (int i = 0; i < mapa.length; i++) {
@@ -128,14 +127,15 @@ public class GerenciadorArquivo {
 
                     estoque.cadastrarProduto(e);
 
-                // Restaurar posição no galpão
+                // Restaurar posições do galpão
                 } else if (dados[0].equals("A")) {
 
                     int codigo = Integer.parseInt(dados[1]);
                     int corredor = Integer.parseInt(dados[2]);
                     int prateleira = Integer.parseInt(dados[3]);
 
-                    Produto produto = estoque.buscarProdutoPorCodigo(codigo);
+                    Produto produto =
+                            estoque.buscarProdutoPorCodigo(codigo);
 
                     if (produto != null) {
                         galpao.alocarProduto(produto, corredor, prateleira);

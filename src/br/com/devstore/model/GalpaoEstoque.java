@@ -16,12 +16,9 @@ public class GalpaoEstoque {
         }
 
         if (galpao[corredor][prateleira] == null) {
-
             galpao[corredor][prateleira] = produto;
             return true;
-
         } else {
-
             return false;
         }
     }
@@ -37,17 +34,18 @@ public class GalpaoEstoque {
             for (int j = 0; j < galpao[i].length; j++) {
 
                 if (galpao[i][j] == null) {
-
                     System.out.print("[LIVRE]");
-
                 } else {
-
                     System.out.print("[OCUPADO]");
                 }
             }
 
             System.out.println();
         }
+    }
+
+    public Produto getProdutoPosicao(int corredor, int prateleira) {
+        return galpao[corredor][prateleira];
     }
     public Produto[][] getGalpao() {
     return galpao;
